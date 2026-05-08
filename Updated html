@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chadec Pharmacy Limited - Abuja</title>
+<meta name="description" content="Licensed pharmacy in Maitama Abuja offering genuine medicines and delivery. Open Mon-Sat 8am-9pm.">
+<style>
+body{font-family:Arial,sans-serif;margin:0;padding:0;color:#1a1a1a;line-height:1.6}
+header{background:#fff;padding:15px 20px;position:sticky;top:0;border-bottom:1px solid #eee;display:flex;justify-content:space-between;align-items:center}
+header .btn{background:#2563eb;color:#fff;padding:10px 16px;border-radius:6px;text-decoration:none;margin-left:10px;font-weight:600}
+header .btn-whatsapp{background:#22c55e}
+section{padding:60px 20px;max-width:1000px;margin:0 auto}
+.hero{background:#f0f7ff;text-align:center;padding:80px 20px}
+.hero h1{font-size:2.2rem;margin:0 0 15px;color:#0f172a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px;margin-top:30px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:25px}
+h2{font-size:1.8rem;color:#0f172a;margin-bottom:20px}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px 20px;font-size:0.9rem}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;margin-top:20px}
+</style>
+</head>
+<body>
+<header>
+<div><strong>Chadec Pharmacy Limited</strong></div>
+<div>
+<a href="tel:+2348068637271" class="btn">Call Us</a>
+<a href="https://wa.me/2348068637271?text=Hello%20Chadec%20Pharmacy%2C%20I%20need%20help%20with" class="btn btn-whatsapp">WhatsApp Us</a>
+</div>
+</header>
+
+<section class="hero">
+<h1>Chadec Pharmacy Limited - Abuja</h1>
+<p>Genuine medicines. Licensed pharmacists. Care you can trust.</p>
+<p><strong>Open Monday to Saturday, 8am-9pm</strong></p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="grid">
+<div class="card"><h3>Prescription Medications</h3><p>Dispensed by licensed pharmacists with proper counseling.</p></div>
+<div class="card"><h3>OTC & Wellness</h3><p>Pain relief, vitamins, maternal and child health products.</p></div>
+<div class="card"><h3>Health Screening</h3><p>Free blood pressure and glucose checks in-store.</p></div>
+<div class="card"><h3>Delivery in Abuja</h3><p>Same-day delivery for verified prescriptions within Abuja.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div style="margin:30px 0; border-radius:10px; overflow:hidden;">
+<iframe 
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3939.8!2d7.4833!3d9.0765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sMaitama%20Shopping%20Complex%20Abuja!5e0!3m2!1sen!2sng!4v1730000"
+width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+</iframe>
+</div>
+
+<div class="contact-grid">
+<div>
+<p><strong>Address:</strong><br>
+Suite A09, Maitama Shopping Complex,<br>
+off Limpopo Street Challawa Crescent,<br>
+Maitama, Abuja, Nigeria</p>
+</div>
+<div>
+<p><strong>Primary WhatsApp/Call:</strong><br>
+<a href="tel:+2348068637271">08068637271</a></p>
+<p><strong>Secondary Line:</strong><br>
+<a href="tel:+2348033057543">08033057543</a></p>
+
+<p><strong>Hours:</strong><br>
+Mon-Sat: 8:00am - 9:00pm<br>
+Closed Sundays</p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Chadec Pharmacy Limited. Registered with Pharmacy Council of Nigeria.</p>
+</footer>
+
+<a href="https://wa.me/2348068637271?text=Hello%20Chadec%20Pharmacy%2C%20I%20need%20help%20with" style="position:fixed;bottom:20px;right:20px;background:#22c55e;color:#fff;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.2);font-size:28px;">💬</a>
+</body>
+</html>   
